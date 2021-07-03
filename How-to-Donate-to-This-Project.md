@@ -1,4 +1,4 @@
-If you want to support this project, you can send crypto balances to my BTC, ETH or BNB wallet. It will ensure further development of this app. You can find my wallet addresses below:
+If you want to support this project, you can send some crypto balances to my BTC, ETH or BNB wallet. It means a lot to me and ensure further development of this app. You can find my wallet addresses below:
 
 ## Bitcoin (BTC)
 
